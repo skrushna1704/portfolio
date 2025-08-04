@@ -1,4 +1,33 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/pages/api-reference/create-next-app).
+# Shrikrushna Gaikwad - Portfolio
+
+A modern, responsive portfolio website showcasing my work as a Full Stack Developer with over 3 years of experience.
+
+## About Me
+
+I am a highly motivated Full Stack Developer with expertise in crafting interactive and scalable user interfaces and robust backend systems. I specialize in modern web technologies including React, Next.js, Node.js, and AWS deployment.
+
+## Features
+
+- **Responsive Design**: Optimized for all devices and screen sizes
+- **Dark/Light Mode**: Toggle between themes
+- **Modern UI**: Built with Tailwind CSS and custom components
+- **Performance Optimized**: Fast loading times and smooth animations
+- **SEO Friendly**: Proper meta tags and structured data
+
+## Technologies Used
+
+- **Frontend**: React, Next.js, TypeScript, Tailwind CSS
+- **Backend**: Node.js, Express.js, MongoDB
+- **DevOps**: AWS Amplify, AWS Elastic Beanstalk
+- **UI Libraries**: Chakra UI, MUI, Radix UI
+- **APIs & Tools**: OpenAI API, Cloudinary, Supabase, JWT, OAuth 2.0
+
+## Projects Featured
+
+1. **LearnLoop** - Peer-to-peer skill exchange platform deployed on AWS
+2. **E-Bazzar** - Full-stack e-commerce application
+3. **Weather App** - Responsive weather application
+4. **Todo App** - Feature-rich task management application
 
 ## Getting Started
 
@@ -16,25 +45,16 @@ bun dev
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `pages/index.tsx`. The page auto-updates as you edit the file.
+## Contact
 
-[API routes](https://nextjs.org/docs/pages/building-your-application/routing/api-routes) can be accessed on [http://localhost:3000/api/hello](http://localhost:3000/api/hello). This endpoint can be edited in `pages/api/hello.ts`.
+- **Email**: skrushna1704@gmail.com
+- **LinkedIn**: [Shrikrushna Gaikwad](https://www.linkedin.com/in/shrikrushna-gaikwad-aa95a4236/)
+- **GitHub**: [skrushna1704](https://github.com/skrushna1704)
 
-The `pages/api` directory is mapped to `/api/*`. Files in this directory are treated as [API routes](https://nextjs.org/docs/pages/building-your-application/routing/api-routes) instead of React pages.
+## Deployment
 
-This project uses [`next/font`](https://nextjs.org/docs/pages/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+This portfolio is deployed on Vercel for optimal performance and global CDN distribution.
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn-pages-router) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/pages/building-your-application/deploying) for more details.
+© 2025 Shrikrushna Gaikwad. All rights reserved.
