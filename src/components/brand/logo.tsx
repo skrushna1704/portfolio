@@ -16,10 +16,10 @@ export function Logo({ variant = "mark", className, priority }: LogoProps) {
         <Image
           src="/brand/logo.png"
           alt={`${SITE.name} logo`}
-          width={280}
+          width={320}
           height={280}
           priority={priority}
-          className="h-auto w-48 md:w-64"
+          className="h-auto w-56 bg-transparent md:w-72"
         />
       </div>
     );
@@ -29,7 +29,7 @@ export function Logo({ variant = "mark", className, priority }: LogoProps) {
     <Link
       href="/"
       className={cn(
-        "inline-flex bg-transparent items-center rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan",
+        "inline-flex items-center bg-transparent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan rounded-md",
         className,
       )}
       aria-label={`${SITE.name} home`}
@@ -37,10 +37,10 @@ export function Logo({ variant = "mark", className, priority }: LogoProps) {
       <Image
         src="/brand/logo.png"
         alt={`${SITE.name} logo`}
-        width={140}
-        height={140}
+        width={180}
+        height={157}
         priority={priority}
-        className="h-12 w-12 object-contain sm:h-14 sm:w-14"
+        className="h-14 w-auto bg-transparent object-contain sm:h-16"
       />
     </Link>
   );
