@@ -1,60 +1,40 @@
-# Shrikrushna Gaikwad - Portfolio
+# Shrikrushna Gaikwad — Portfolio
 
-A modern, responsive portfolio website showcasing my work as a Full Stack Developer with over 3 years of experience.
+Premium dark portfolio for an AI Full Stack Engineer.
 
-## About Me
+**Live:** https://portfolio-shrikrushna.vercel.app
 
-I am a highly motivated Full Stack Developer with expertise in crafting interactive and scalable user interfaces and robust backend systems. I specialize in modern web technologies including React, Next.js, Node.js, and AWS deployment.
+## Stack
 
-## Features
+- Next.js 15 (App Router)
+- TypeScript
+- Tailwind CSS + shadcn-style primitives
+- Framer Motion · GSAP · React Three Fiber
+- Lucide icons
 
-- **Responsive Design**: Optimized for all devices and screen sizes
-- **Dark/Light Mode**: Toggle between themes
-- **Modern UI**: Built with Tailwind CSS and custom components
-- **Performance Optimized**: Fast loading times and smooth animations
-- **SEO Friendly**: Proper meta tags and structured data
-
-## Technologies Used
-
-- **Frontend**: React, Next.js, TypeScript, Tailwind CSS
-- **Backend**: Node.js, Express.js, MongoDB
-- **DevOps**: AWS Amplify, AWS Elastic Beanstalk
-- **UI Libraries**: Chakra UI, MUI, Radix UI
-- **APIs & Tools**: OpenAI API, Cloudinary, Supabase, JWT, OAuth 2.0
-
-## Projects Featured
-
-1. **LearnLoop** - Peer-to-peer skill exchange platform deployed on AWS
-2. **E-Bazzar** - Full-stack e-commerce application
-3. **Weather App** - Responsive weather application
-4. **Todo App** - Feature-rich task management application
-
-## Getting Started
-
-First, run the development server:
+## Develop
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-## Contact
+## Contact form env
 
-- **Email**: skrushna1704@gmail.com
-- **LinkedIn**: [Shrikrushna Gaikwad](https://www.linkedin.com/in/shrikrushna-gaikwad-aa95a4236/)
-- **GitHub**: [skrushna1704](https://github.com/skrushna1704)
+Copy `.env.example` → `.env.local` and set either:
 
-## Deployment
+- `FORMSPREE_URL`, or
+- `RESEND_API_KEY` (+ optional `RESEND_FROM_EMAIL`, `CONTACT_TO_EMAIL`)
 
-This portfolio is deployed on Vercel for optimal performance and global CDN distribution.
+Without these, the form falls back to `mailto:`.
 
----
+## Content
 
-© 2025 Shrikrushna Gaikwad. All rights reserved.
+Edit typed modules under `src/content/` (projects, experience, blog, skills, etc.).
+
+## Specs
+
+- Design: `docs/superpowers/specs/2026-07-16-portfolio-redesign-design.md`
+- Plan: `docs/superpowers/plans/2026-07-16-portfolio-redesign.md`
