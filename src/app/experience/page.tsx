@@ -13,13 +13,13 @@ export default function ExperiencePage() {
       <p className="font-mono text-xs uppercase tracking-[0.2em] text-cyan">Experience</p>
       <h1 className="mt-3 text-4xl font-semibold tracking-tight">Career timeline</h1>
       <p className="mt-3 text-muted-foreground">
-        Draft dates from resume — update when corrected ranges are provided.
+        AI full-stack delivery across product platforms and enterprise systems.
       </p>
 
       <ol className="relative mt-12 space-y-12 border-l border-white/10 pl-6">
         {EXPERIENCE.map((role) => (
-          <li key={`${role.company}-${role.title}-${role.start}`}>
-            <div className="absolute -left-1.5 mt-1.5 h-3 w-3 rounded-full bg-brand-gradient" />
+          <li key={`${role.company}-${role.title}-${role.start}`} className="relative">
+            <div className="absolute -left-[1.9rem] mt-1.5 h-3 w-3 rounded-full bg-brand-gradient shadow-[0_0_12px_rgba(0,229,255,0.45)]" />
             <p className="font-mono text-xs text-cyan">
               {role.start} — {role.end} · {role.location}
             </p>

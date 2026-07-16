@@ -21,6 +21,9 @@ export type GithubActivityData = {
 
 const USERNAME = "skrushna1704";
 
+/** Curated repos shown in the Activity snapshot (order preserved). */
+const FEATURED_REPO_NAMES = ["LearnLoop", "contentCreator", "Grocery-Shop"] as const;
+
 function levelFromCount(count: number): number {
   if (count <= 0) return 0;
   if (count <= 2) return 1;
@@ -91,17 +94,26 @@ export async function getGithubActivity(): Promise<GithubActivityData> {
       archived: boolean;
     }>;
 
-    const pinned = repos
-      .filter((r) => !r.fork && !r.archived)
-      .sort((a, b) => b.stargazers_count - a.stargazers_count || a.name.localeCompare(b.name))
-      .slice(0, 3)
-      .map((r) => ({
-        name: r.name,
-        description: r.description,
-        language: r.language,
-        stars: r.stargazers_count,
-        url: r.html_url,
-      }));
+    const byName = new Map(repos.map((r) => [r.name.toLowerCase(), r]));
+    const pinned = FEATURED_REPO_NAMES.map((name) => {
+      const r = byName.get(name.toLowerCase());
+      if (r) {
+        return {
+          name: r.name,
+          description: r.description,
+          language: r.language,
+          stars: r.stargazers_count,
+          url: r.html_url,
+        };
+      }
+      return {
+        name,
+        description: null,
+        language: null,
+        stars: 0,
+        url: `https://github.com/${USERNAME}/${name}`,
+      };
+    });
 
     let weeks: number[][] = [];
     if (contribRes.ok) {

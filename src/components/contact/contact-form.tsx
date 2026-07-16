@@ -6,49 +6,22 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { SITE } from "@/content/site";
 
+/** Mailto-only contact for now — Formspree/Resend can be wired later via /api/contact. */
 export function ContactForm() {
-  const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">("idle");
-  const [message, setMessage] = useState("");
+  const [status, setStatus] = useState<"idle" | "ready">("idle");
 
-  async function onSubmit(e: React.FormEvent<HTMLFormElement>) {
+  function onSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
     const form = e.currentTarget;
     const data = new FormData(form);
-    const payload = {
-      name: String(data.get("name") || ""),
-      email: String(data.get("email") || ""),
-      message: String(data.get("message") || ""),
-    };
+    const name = String(data.get("name") || "");
+    const email = String(data.get("email") || "");
+    const message = String(data.get("message") || "");
 
-    setStatus("loading");
-    setMessage("");
-
-    try {
-      const res = await fetch("/api/contact", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(payload),
-      });
-
-      if (res.ok) {
-        setStatus("success");
-        setMessage("Message sent. I’ll get back to you soon.");
-        form.reset();
-        return;
-      }
-
-      const subject = encodeURIComponent(`Portfolio note from ${payload.name}`);
-      const body = encodeURIComponent(`${payload.message}\n\n— ${payload.name} (${payload.email})`);
-      window.location.href = `mailto:${SITE.email}?subject=${subject}&body=${body}`;
-      setStatus("error");
-      setMessage("Form API unavailable — opened your email client instead.");
-    } catch {
-      const subject = encodeURIComponent(`Portfolio note from ${payload.name}`);
-      const body = encodeURIComponent(`${payload.message}\n\n— ${payload.name} (${payload.email})`);
-      window.location.href = `mailto:${SITE.email}?subject=${subject}&body=${body}`;
-      setStatus("error");
-      setMessage("Could not reach the server — opened your email client instead.");
-    }
+    const subject = encodeURIComponent(`Portfolio note from ${name}`);
+    const body = encodeURIComponent(`${message}\n\n— ${name} (${email})`);
+    window.location.href = `mailto:${SITE.email}?subject=${subject}&body=${body}`;
+    setStatus("ready");
   }
 
   return (
@@ -71,15 +44,17 @@ export function ContactForm() {
         </label>
         <Textarea id="message" name="message" required />
       </div>
-      <Button type="submit" disabled={status === "loading"}>
-        {status === "loading" ? "Sending…" : "Send message"}
-      </Button>
-      {message ? (
-        <p
-          className={status === "success" ? "text-sm text-cyan" : "text-sm text-muted-foreground"}
-          role="status"
-        >
-          {message}
+      <Button type="submit">Send via email</Button>
+      <p className="text-xs text-muted-foreground">
+        Opens your email app to message{" "}
+        <a className="text-cyan hover:underline" href={`mailto:${SITE.email}`}>
+          {SITE.email}
+        </a>
+        .
+      </p>
+      {status === "ready" ? (
+        <p className="text-sm text-muted-foreground" role="status">
+          If nothing opened, email me directly at {SITE.email}.
         </p>
       ) : null}
     </form>

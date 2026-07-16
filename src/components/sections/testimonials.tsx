@@ -9,7 +9,7 @@ export function Testimonials() {
         <SectionHeading
           eyebrow="Testimonials"
           title="What collaborators notice"
-          description="Placeholder quotes for layout — replace with permissioned names when ready."
+          description="Sample quotes for layout — swap in permissioned names when you have them."
         />
       </Reveal>
       <div className="mt-10 grid gap-4 md:grid-cols-3">

@@ -25,15 +25,17 @@ export function GsapReveal({
     const ctx = gsap.context(() => {
       gsap.fromTo(
         el,
-        { autoAlpha: 0, y: 40 },
+        { autoAlpha: 0, y: 28 },
         {
           autoAlpha: 1,
           y: 0,
-          duration: 0.9,
+          duration: 0.75,
           ease: "power3.out",
+          immediateRender: false,
           scrollTrigger: {
             trigger: el,
-            start: "top 85%",
+            start: "top 88%",
+            toggleActions: "play none none none",
             once: true,
           },
         },
@@ -43,8 +45,9 @@ export function GsapReveal({
     return () => ctx.revert();
   }, [reduce]);
 
+  // Stay visible by default so content never disappears if GSAP/ScrollTrigger fails.
   return (
-    <div ref={ref} className={cn(reduce ? undefined : "opacity-0", className)}>
+    <div ref={ref} className={cn(className)}>
       {children}
     </div>
   );

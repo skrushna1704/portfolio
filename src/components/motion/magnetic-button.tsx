@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import { motion, useMotionValue, useSpring, useReducedMotion } from "framer-motion";
 import { cn } from "@/lib/utils";
 
@@ -13,12 +13,21 @@ export function MagneticButton({
 }) {
   const reduce = useReducedMotion();
   const ref = useRef<HTMLDivElement>(null);
+  const [enabled, setEnabled] = useState(false);
   const x = useMotionValue(0);
   const y = useMotionValue(0);
   const springX = useSpring(x, { stiffness: 220, damping: 18 });
   const springY = useSpring(y, { stiffness: 220, damping: 18 });
 
-  if (reduce) {
+  useEffect(() => {
+    const mq = window.matchMedia("(pointer: fine)");
+    const update = () => setEnabled(mq.matches);
+    update();
+    mq.addEventListener("change", update);
+    return () => mq.removeEventListener("change", update);
+  }, []);
+
+  if (reduce || !enabled) {
     return <div className={className}>{children}</div>;
   }
 
@@ -33,8 +42,8 @@ export function MagneticButton({
         const rect = el.getBoundingClientRect();
         const dx = e.clientX - (rect.left + rect.width / 2);
         const dy = e.clientY - (rect.top + rect.height / 2);
-        x.set(dx * 0.25);
-        y.set(dy * 0.25);
+        x.set(dx * 0.22);
+        y.set(dy * 0.22);
       }}
       onPointerLeave={() => {
         x.set(0);

@@ -8,12 +8,12 @@ import { TextReveal } from "@/components/motion/text-reveal";
 
 export function Hero() {
   return (
-    <section className="relative overflow-hidden pt-32 pb-20 sm:pt-36 sm:pb-28">
+    <section className="relative overflow-hidden pt-28 pb-16 sm:pt-36 sm:pb-28">
       <div className="pointer-events-none absolute inset-0 bg-aurora" aria-hidden />
       <div className="pointer-events-none absolute -left-24 top-24 h-64 w-64 rounded-full bg-cyan/10 blur-3xl" aria-hidden />
       <div className="pointer-events-none absolute -right-16 bottom-10 h-72 w-72 rounded-full bg-purple/10 blur-3xl" aria-hidden />
 
-      <div className="relative mx-auto grid max-w-6xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-[1.1fr_0.9fr]">
+      <div className="relative mx-auto grid max-w-6xl items-center gap-10 px-4 sm:gap-12 sm:px-6 lg:grid-cols-[1.1fr_0.9fr]">
         <div>
           <p className="font-mono text-sm text-cyan">{SITE.tagline}</p>
           <h1 className="mt-4 text-4xl font-semibold tracking-tight text-foreground sm:text-5xl lg:text-6xl">
@@ -21,27 +21,27 @@ export function Hero() {
             <TextReveal
               as="span"
               text={SITE.headline}
-              className="mt-4 block max-w-xl text-2xl font-medium text-foreground sm:text-3xl"
+              className="mt-4 max-w-xl text-2xl font-medium leading-snug text-foreground sm:text-3xl"
             />
           </h1>
           <p className="mt-5 max-w-xl text-base leading-relaxed text-muted-foreground sm:text-lg">
             {SITE.subheadline}
           </p>
-          <div className="mt-8 flex flex-wrap gap-3">
-            <MagneticButton>
-              <Button asChild size="lg">
+          <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+            <MagneticButton className="w-full sm:w-auto">
+              <Button asChild size="lg" className="w-full sm:w-auto">
                 <Link href="/projects">
                   View projects <ArrowUpRight className="h-4 w-4" />
                 </Link>
               </Button>
             </MagneticButton>
-            <MagneticButton>
-              <Button asChild variant="secondary" size="lg">
+            <MagneticButton className="w-full sm:w-auto">
+              <Button asChild variant="secondary" size="lg" className="w-full sm:w-auto">
                 <Link href="/contact">Hire me</Link>
               </Button>
             </MagneticButton>
-            <MagneticButton>
-              <Button asChild variant="outline" size="lg">
+            <MagneticButton className="w-full sm:w-auto">
+              <Button asChild variant="outline" size="lg" className="w-full sm:w-auto">
                 <a href={SITE.resume} target="_blank" rel="noopener noreferrer">
                   Resume
                 </a>
@@ -51,8 +51,8 @@ export function Hero() {
           <p className="mt-6 text-sm text-muted-foreground">{SITE.location}</p>
         </div>
 
-        <div className="relative mx-auto w-full max-w-md">
-          <div className="glass gradient-border relative overflow-hidden rounded-3xl p-3 transition duration-500 hover:shadow-glow">
+        <div className="relative mx-auto w-full max-w-sm sm:max-w-md">
+          <div className="glass gradient-border relative overflow-hidden rounded-3xl p-2.5 transition duration-500 hover:shadow-glow sm:p-3">
             <div className="relative aspect-[4/5] overflow-hidden rounded-2xl">
               <Image
                 src="/images/profile.webp"

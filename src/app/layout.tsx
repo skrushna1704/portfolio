@@ -6,6 +6,7 @@ import { Footer } from "@/components/layout/footer";
 import { Providers } from "@/components/layout/providers";
 import { ScrollProgress } from "@/components/motion/scroll-progress";
 import { Spotlight } from "@/components/motion/spotlight";
+import { Particles } from "@/components/motion/particles";
 import { createMetadata } from "@/lib/seo";
 import "./globals.css";
 
@@ -16,10 +17,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en" className="dark">
       <body className={`${GeistSans.variable} ${GeistMono.variable}`}>
         <Providers>
+          <Particles />
           <ScrollProgress />
           <Spotlight />
           <Navbar />
-          <main className="min-h-screen">{children}</main>
+          <main className="relative z-10 min-h-screen">{children}</main>
           <Footer />
         </Providers>
       </body>

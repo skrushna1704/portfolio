@@ -20,12 +20,12 @@ export function TextReveal({
   }
 
   return (
-    <Tag className={cn("flex flex-wrap gap-x-[0.35em]", className)}>
+    <Tag className={cn(className, "flex flex-wrap gap-x-[0.35em]")}>
       {words.map((word, i) => (
         <motion.span
           key={`${word}-${i}`}
-          className="inline-block overflow-hidden"
-          initial={{ y: "100%", opacity: 0 }}
+          className="inline-block"
+          initial={{ y: "0.6em", opacity: 0 }}
           animate={{ y: 0, opacity: 1 }}
           transition={{ duration: 0.55, delay: 0.08 + i * 0.05, ease: [0.22, 1, 0.36, 1] }}
         >

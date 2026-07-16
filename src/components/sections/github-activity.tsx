@@ -15,7 +15,7 @@ export async function GithubActivity() {
           title="Activity snapshot"
           description={
             data.source === "live"
-              ? "Live profile stats, recent contribution intensity, and top public repos."
+              ? "Live profile stats, recent contribution intensity, and selected public repos."
               : "Showing cached fallback data — live GitHub API temporarily unavailable."
           }
         />

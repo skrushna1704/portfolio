@@ -37,8 +37,8 @@ export function AboutTeaser() {
         <Reveal delay={0.08}>
           <ol className="relative space-y-6 border-l border-white/10 pl-6">
             {recent.map((role) => (
-              <li key={`${role.company}-${role.title}`}>
-                <div className="absolute -left-1.5 mt-1.5 h-3 w-3 rounded-full bg-brand-gradient" />
+              <li key={`${role.company}-${role.title}`} className="relative">
+                <div className="absolute -left-[1.9rem] mt-1.5 h-3 w-3 rounded-full bg-brand-gradient" />
                 <p className="font-mono text-xs text-cyan">
                   {role.start} — {role.end}
                 </p>

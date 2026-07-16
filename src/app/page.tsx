@@ -1,4 +1,3 @@
-import dynamic from "next/dynamic";
 import { Hero } from "@/components/sections/hero";
 import { Stats } from "@/components/sections/stats";
 import { AboutTeaser } from "@/components/sections/about-teaser";
@@ -11,17 +10,6 @@ import { ContactTeaser } from "@/components/sections/contact-teaser";
 import { GsapReveal } from "@/components/motion/gsap-reveal";
 import { personJsonLd } from "@/lib/seo";
 
-const AiPlayground = dynamic(
-  () => import("@/components/sections/ai-playground").then((m) => m.AiPlayground),
-  {
-    loading: () => (
-      <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6">
-        <div className="glass h-64 animate-pulse rounded-2xl" />
-      </div>
-    ),
-  },
-);
-
 export default function HomePage() {
   return (
     <>
@@ -33,16 +21,25 @@ export default function HomePage() {
       <GsapReveal>
         <Stats />
       </GsapReveal>
-      <AboutTeaser />
+      <GsapReveal>
+        <AboutTeaser />
+      </GsapReveal>
       <GsapReveal>
         <SkillsMatrix />
       </GsapReveal>
-      <FeaturedProjects />
-      <AiPlayground />
+      <GsapReveal>
+        <FeaturedProjects />
+      </GsapReveal>
       <GithubActivity />
-      <Testimonials />
-      <BlogTeaser />
-      <ContactTeaser />
+      <GsapReveal>
+        <Testimonials />
+      </GsapReveal>
+      <GsapReveal>
+        <BlogTeaser />
+      </GsapReveal>
+      <GsapReveal>
+        <ContactTeaser />
+      </GsapReveal>
     </>
   );
 }

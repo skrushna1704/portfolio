@@ -55,6 +55,6 @@ export function personJsonLd() {
       addressRegion: "Maharashtra",
       addressCountry: "IN",
     },
-    sameAs: [SITE.github, SITE.linkedin, SITE.medium],
+    sameAs: [SITE.github, SITE.linkedin, SITE.twitter, SITE.medium],
   };
 }

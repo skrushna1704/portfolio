@@ -1,33 +1,33 @@
-/** Static mock — upgrade to live GitHub API later if requested. */
+/** Fallback when live GitHub API is unavailable. */
 export const GITHUB_ACTIVITY = {
   username: "skrushna1704",
   profileUrl: "https://github.com/skrushna1704",
   summary: {
-    publicRepos: 24,
+    publicRepos: 42,
     contributionsYear: 680,
     streakDays: 14,
   },
   pinned: [
     {
-      name: "learnloop",
+      name: "LearnLoop",
       description: "Peer-to-peer skill exchange with realtime messaging and video",
       language: "TypeScript",
-      stars: 12,
-      url: "https://github.com/skrushna1704/learnloop",
+      stars: 0,
+      url: "https://github.com/skrushna1704/LearnLoop",
     },
     {
-      name: "portfolio",
-      description: "Personal portfolio — AI Full Stack Engineer",
-      language: "TypeScript",
-      stars: 4,
-      url: "https://github.com/skrushna1704/portfolio",
+      name: "contentCreator",
+      description: "Content creator tooling",
+      language: null,
+      stars: 0,
+      url: "https://github.com/skrushna1704/contentCreator",
     },
     {
-      name: "e-bazzar",
-      description: "Full-stack ecommerce experiments",
-      language: "JavaScript",
-      stars: 6,
-      url: "https://github.com/skrushna1704/e-bazzar",
+      name: "Grocery-Shop",
+      description: "Grocery shop application",
+      language: null,
+      stars: 0,
+      url: "https://github.com/skrushna1704/Grocery-Shop",
     },
   ],
   /** 52 weeks × intensity 0–4 for contribution heatmap mock */

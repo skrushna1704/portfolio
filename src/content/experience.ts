@@ -7,13 +7,12 @@ export type ExperienceRole = {
   bullets: string[];
 };
 
-/** Draft dates from resume — update when user provides corrected ranges (spec 3C). */
 export const EXPERIENCE: ExperienceRole[] = [
   {
     company: "Devzy.ai",
     title: "AI Full Stack Developer",
     location: "Remote",
-    start: "Apr 2025",
+    start: "28 Jan 2026",
     end: "Present",
     bullets: [
       "Own frontend and backend for an AI-native Human-AI Code Validation and Governance platform for regulated industries (SOC 2, HIPAA, PCI-DSS, GDPR).",
@@ -28,7 +27,7 @@ export const EXPERIENCE: ExperienceRole[] = [
     company: "Enterprise Minds, Inc",
     title: "Full Stack Developer",
     location: "Pune, India",
-    start: "Sep 2022",
+    start: "21 Sep 2021",
     end: "Present",
     bullets: [
       "Developed multiple Beckn Application Platforms (BAPs) for mobility, retail, and tourism domains.",
@@ -37,17 +36,6 @@ export const EXPERIENCE: ExperienceRole[] = [
       "Built REST APIs for authentication, user profiles, and analytics tracking.",
       "Optimized MongoDB queries, improving API response times by 60%.",
       "Delivered scalable frontend with React, TypeScript, and Redux.",
-    ],
-  },
-  {
-    company: "Enterprise Minds, Inc",
-    title: "Trainee Software Engineer",
-    location: "Pune, India",
-    start: "Apr 2022",
-    end: "Aug 2022",
-    bullets: [
-      "Built responsive web applications using React.js, JavaScript, HTML5, and CSS3.",
-      "Delivered 8 production-ready features with cross-browser compatible design.",
     ],
   },
 ];
