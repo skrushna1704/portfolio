@@ -7,7 +7,7 @@ import { LazyThreeHero } from "@/components/three/lazy-three";
 
 export function Hero() {
   return (
-    <section className="relative overflow-hidden pt-28 pb-20 sm:pt-32 sm:pb-28">
+    <section className="relative overflow-hidden pt-32 pb-20 sm:pt-36 sm:pb-28">
       <div className="pointer-events-none absolute inset-0 bg-aurora" aria-hidden />
       <div className="relative mx-auto grid max-w-6xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-[1.1fr_0.9fr]">
         <div>
