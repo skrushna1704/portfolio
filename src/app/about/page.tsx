@@ -20,7 +20,7 @@ export default function AboutPage() {
       <div className="mt-10 grid gap-10 md:grid-cols-[200px_1fr]">
         <div className="relative mx-auto aspect-[4/5] w-48 overflow-hidden rounded-2xl border border-white/10 md:w-full">
           <Image
-            src="/images/profile.png"
+            src="/images/profile.webp"
             alt={`${SITE.name} portrait`}
             fill
             className="object-cover object-top"
