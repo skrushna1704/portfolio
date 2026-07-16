@@ -1,7 +1,7 @@
-import Image from "next/image";
 import Link from "next/link";
-import { cn } from "@/lib/utils";
+import { LogoMark } from "@/components/brand/logo-mark";
 import { SITE } from "@/content/site";
+import { cn } from "@/lib/utils";
 
 type LogoProps = {
   variant?: "mark" | "full";
@@ -9,18 +9,22 @@ type LogoProps = {
   priority?: boolean;
 };
 
-export function Logo({ variant = "mark", className, priority }: LogoProps) {
+export function Logo({ variant = "mark", className }: LogoProps) {
   if (variant === "full") {
     return (
-      <div className={cn("flex flex-col items-start gap-3", className)}>
-        <Image
-          src="/brand/logo.png"
-          alt={`${SITE.name} logo`}
-          width={320}
-          height={280}
-          priority={priority}
-          className="h-auto w-56 bg-transparent md:w-72"
-        />
+      <div className={cn("flex flex-col items-center gap-3 text-center", className)}>
+        <LogoMark className="h-28 w-28 sm:h-32 sm:w-32" title={SITE.name} />
+        <div>
+          <p className="text-xl font-semibold tracking-[0.18em] text-foreground sm:text-2xl">
+            SHRIKRUSHNA
+          </p>
+          <div className="mt-2 flex items-center gap-3">
+            <span className="h-px flex-1 bg-brand-gradient" />
+            <p className="text-sm font-medium tracking-[0.35em] text-foreground">GAIKWAD</p>
+            <span className="h-px flex-1 bg-brand-gradient" />
+          </div>
+          <p className="mt-3 font-mono text-xs text-cyan sm:text-sm">{SITE.tagline}</p>
+        </div>
       </div>
     );
   }
@@ -29,19 +33,12 @@ export function Logo({ variant = "mark", className, priority }: LogoProps) {
     <Link
       href="/"
       className={cn(
-        "inline-flex items-center bg-transparent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan rounded-md",
+        "inline-flex items-center rounded-md bg-transparent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan",
         className,
       )}
       aria-label={`${SITE.name} home`}
     >
-      <Image
-        src="/brand/logo.png"
-        alt={`${SITE.name} logo`}
-        width={180}
-        height={157}
-        priority={priority}
-        className="h-14 w-auto bg-transparent object-contain sm:h-16"
-      />
+      <LogoMark className="h-12 w-12 sm:h-14 sm:w-14" title={SITE.name} />
     </Link>
   );
 }
