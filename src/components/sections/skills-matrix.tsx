@@ -9,8 +9,8 @@ export function SkillsMatrix() {
       <Reveal>
         <SectionHeading
           eyebrow="Skills"
-          title="A matrix built for AI-native product work"
-          description="Frontend systems, backend APIs, LLM orchestration, and cloud delivery."
+          title="A stack for full-stack delivery and AI features"
+          description="Frontend, backend, databases, and cloud — plus AI / LLM work from production products."
         />
       </Reveal>
       <div className="mt-10 grid gap-4 md:grid-cols-2 lg:grid-cols-3">

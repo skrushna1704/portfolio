@@ -13,7 +13,7 @@ export function AboutTeaser() {
       <Reveal>
         <SectionHeading
           eyebrow="About"
-          title="Building AI products end to end"
+          title="Full stack products — with AI in the mix"
           description={ABOUT.intro}
         />
       </Reveal>

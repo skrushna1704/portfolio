@@ -3,6 +3,7 @@ export type SkillGroup = {
   items: string[];
 };
 
+/** Full stack core + AI as a first-class group (not the only story). */
 export const SKILL_GROUPS: SkillGroup[] = [
   {
     name: "Frontend",
@@ -28,9 +29,9 @@ export const SKILL_GROUPS: SkillGroup[] = [
     items: [
       "OpenAI API",
       "LLM Prompting",
-      "EVALS",
-      "Multi-model Orchestration",
       "Structured Outputs",
+      "Multi-model Orchestration",
+      "EVALS",
       "Vision-based Flows",
     ],
   },

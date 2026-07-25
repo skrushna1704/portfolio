@@ -11,7 +11,7 @@ export function ContactTeaser() {
           <SectionHeading
             eyebrow="Contact"
             title="Let’s build something production-grade"
-            description="Open to AI full-stack roles, product collaborations, and consulting."
+            description="Open to full-stack and AI-capable roles, product collaborations, and consulting."
           />
           <dl className="mt-8 space-y-3 text-sm">
             <div>

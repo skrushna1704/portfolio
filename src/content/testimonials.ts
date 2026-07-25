@@ -4,24 +4,24 @@ export type Testimonial = {
   context: string;
 };
 
-/** Placeholder quotes — replace with real permissioned testimonials later. */
+/** Placeholder quotes — replace with permissioned names when ready. */
 export const TESTIMONIALS: Testimonial[] = [
   {
     quote:
-      "Shrikrushna owns AI product surfaces end to end — from model orchestration to the UI engineers actually use.",
+      "Shrikrushna delivers full-stack features end to end — clean React UIs, solid Node APIs, and thoughtful trade-offs under real deadlines.",
     role: "Engineering collaborator",
-    context: "AI platform delivery",
+    context: "Product delivery",
   },
   {
     quote:
-      "Reliable full-stack execution with strong judgment on quality gates, EVALS, and shipping under real constraints.",
+      "Owns AI product surfaces when needed — from model orchestration to the UI engineers actually use — without losing full-stack craftsmanship.",
     role: "Tech lead",
-    context: "Code validation systems",
+    context: "AI + platform work",
   },
   {
     quote:
-      "Clear communicator, solid React/Node craftsmanship, and a practical approach to LLM features in production.",
+      "Clear communicator with strong React/Node skills and a practical approach to shipping LLM features in production.",
     role: "Product peer",
-    context: "Career / tooling products",
+    context: "Web + AI features",
   },
 ];

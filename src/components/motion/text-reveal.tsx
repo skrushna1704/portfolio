@@ -30,6 +30,7 @@ export function TextReveal({
           transition={{ duration: 0.55, delay: 0.08 + i * 0.05, ease: [0.22, 1, 0.36, 1] }}
         >
           {word}
+          {i < words.length - 1 ? "\u00A0" : null}
         </motion.span>
       ))}
     </Tag>

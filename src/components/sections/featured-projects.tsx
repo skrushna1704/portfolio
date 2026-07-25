@@ -15,7 +15,7 @@ export function FeaturedProjects() {
           <SectionHeading
             eyebrow="Projects"
             title="Featured product work"
-            description="AI platforms and full-stack systems — problem, architecture, and outcomes."
+            description="Full-stack platforms and AI products — problem, architecture, and outcomes."
           />
           <Button asChild variant="secondary">
             <Link href="/projects">All projects</Link>

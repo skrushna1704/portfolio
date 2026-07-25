@@ -1,10 +1,11 @@
 export const ABOUT = {
   intro:
-    "I'm Shrikrushna Gaikwad — an AI Full Stack Engineer based in Pune. I design and ship scalable web applications, AI-powered systems, and developer tooling used in real production environments.",
+    "I'm Shrikrushna Gaikwad — a Full Stack & AI Engineer based in Pune. For 4+ years I've shipped scalable web apps end to end; more recently I've also built AI-powered product features used in real production environments.",
   focus: [
-    "Multi-model LLM orchestration and EVALS for trustworthy AI outputs",
     "Full-stack product engineering with React, Next.js, and Node.js",
+    "REST APIs, auth, and data layers with MongoDB / PostgreSQL",
     "Realtime systems (WebSockets, WebRTC) and Chrome Extension workflows",
+    "AI in production — multi-model LLM flows, structured outputs, and EVALS",
     "Cloud deployment on AWS with CI/CD and GitHub-native integrations",
   ],
   education: {

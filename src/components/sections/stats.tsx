@@ -38,7 +38,9 @@ function StatItem({
 }) {
   const ref = useRef<HTMLDivElement>(null);
   const [active, setActive] = useState(false);
-  const display = useCountUp(value, active);
+  const counted = useCountUp(value, active);
+  // Show final value until the count-up starts (avoids a visible "0" flash / SEO empty state).
+  const display = active ? counted : value;
 
   useEffect(() => {
     const el = ref.current;
@@ -71,7 +73,7 @@ export function Stats() {
         <SectionHeading
           eyebrow="Impact"
           title="Numbers that map to shipped systems"
-          description="Selected signals from production AI platforms and full-stack delivery."
+          description="Selected signals from full-stack delivery and AI-enabled product work."
         />
       </Reveal>
       <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">

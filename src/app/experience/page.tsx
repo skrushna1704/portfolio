@@ -13,7 +13,7 @@ export default function ExperiencePage() {
       <p className="font-mono text-xs uppercase tracking-[0.2em] text-cyan">Experience</p>
       <h1 className="mt-3 text-4xl font-semibold tracking-tight">Career timeline</h1>
       <p className="mt-3 text-muted-foreground">
-        AI full-stack delivery across product platforms and enterprise systems.
+        Full-stack delivery across enterprise platforms — and AI full-stack work on production AI products.
       </p>
 
       <ol className="relative mt-12 space-y-12 border-l border-white/10 pl-6">

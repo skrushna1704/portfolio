@@ -48,7 +48,7 @@ export function Footer() {
           <div className="max-w-md">
             <Logo />
             <p className="mt-4 text-sm leading-relaxed text-muted-foreground">
-              Building production AI systems, developer tooling, and full-stack products.
+              Full-stack products and AI-powered features — shipped in production.
             </p>
             <p className="mt-3 font-mono text-xs text-cyan">{SITE.tagline}</p>
             <Button asChild size="sm" className="mt-5">
@@ -119,7 +119,7 @@ export function Footer() {
             © {new Date().getFullYear()} {SITE.name}
           </p>
           <p className="font-mono text-[11px] text-white/40">
-            AI Full Stack · {SITE.location}
+            Full Stack · AI · {SITE.location}
           </p>
         </div>
       </div>

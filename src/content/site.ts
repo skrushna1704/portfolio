@@ -1,10 +1,10 @@
 export const SITE = {
   name: "Shrikrushna Gaikwad",
-  title: "AI Full Stack Engineer",
-  tagline: "< AI FULL STACK ENGINEER />",
-  headline: "I build production AI systems that teams can trust.",
+  title: "Full Stack & AI Engineer",
+  tagline: "< FULL STACK · AI />",
+  headline: "I build full-stack products — and ship AI where it matters.",
   subheadline:
-    "Full stack engineer with 4+ years shipping React, Node.js, and multi-model LLM platforms — from code validation to real-time product experiences.",
+    "4+ years as a full stack engineer (React, Node.js, cloud) with hands-on AI work in production — LLM features, orchestration, and validation systems.",
   location: "Pune, India",
   email: "skrushna1704@gmail.com",
   phone: "+91 8605653902",
@@ -15,6 +15,6 @@ export const SITE = {
   resume: "/doc/Resume.pdf",
   url: "https://portfolio-shrikrushna.vercel.app",
   description:
-    "Portfolio of Shrikrushna Gaikwad — AI Full Stack Engineer building production-grade AI products, developer tooling, and scalable web platforms.",
+    "Portfolio of Shrikrushna Gaikwad — Full Stack & AI Engineer. 4+ years building web products, APIs, and realtime systems, plus production AI features and LLM tooling.",
   yearsExperience: 4,
 } as const;

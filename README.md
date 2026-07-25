@@ -1,6 +1,6 @@
 # Shrikrushna Gaikwad — Portfolio
 
-Premium dark portfolio for an AI Full Stack Engineer.
+Premium dark portfolio for a Full Stack & AI Engineer — fullstack depth with production AI work.
 
 **Live:** https://portfolio-shrikrushna.vercel.app
 
@@ -9,7 +9,7 @@ Premium dark portfolio for an AI Full Stack Engineer.
 - Next.js 15 (App Router)
 - TypeScript
 - Tailwind CSS + shadcn-style primitives
-- Framer Motion · GSAP · React Three Fiber
+- Framer Motion · GSAP
 - Lucide icons
 
 ## Develop

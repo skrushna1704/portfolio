@@ -4,7 +4,7 @@ import { createMetadata } from "@/lib/seo";
 
 export const metadata = createMetadata({
   title: "Projects",
-  description: "Devzy, Azisly.ai, LearnLoop, DocByInk — featured product work.",
+  description: "Full-stack and AI product work — Devzy, Azisly.ai, LearnLoop, DocByInk.",
   path: "/projects",
 });
 
@@ -16,7 +16,7 @@ export default function ProjectsPage() {
       <p className="font-mono text-xs uppercase tracking-[0.2em] text-cyan">Projects</p>
       <h1 className="mt-3 text-4xl font-semibold tracking-tight">Selected work</h1>
       <p className="mt-3 max-w-2xl text-muted-foreground">
-        Case studies with problem, solution, architecture, challenges, and outcomes.
+        Full-stack platforms and AI products — problem, solution, architecture, and outcomes.
       </p>
       <div className="mt-12 grid gap-4 md:grid-cols-2">
         {projects.map((project) => (

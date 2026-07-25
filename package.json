@@ -2,7 +2,7 @@
   "name": "shrikrushna-portfolio",
   "version": "1.0.0",
   "private": true,
-  "description": "Shrikrushna Gaikwad — AI Full Stack Engineer portfolio",
+  "description": "Shrikrushna Gaikwad — Full Stack & AI Engineer portfolio",
   "author": "Shrikrushna Gaikwad",
   "scripts": {
     "dev": "next dev",
